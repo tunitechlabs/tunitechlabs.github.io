@@ -1,10 +1,14 @@
 ---
 layout: post
 title: "Le DevSecOps : Pourquoi la sécurité n'est plus une option en 2026"
-date: 2026-03-17 01:00:00 +0100
+date: 2026-03-16 01:00:00 +0100
 categories: [DevOps, Sécurité]
 tags: [DevSecOps, CI-CD, Automatisation]
-author: Wahid Hamdi
+author: wahid_hamdi
+
+image:
+  path: /assets/img/devsecops.png
+  alt: DevOps
 ---
 
 Imaginez la scène : votre équipe vient de passer trois semaines à peaufiner une application. Au moment de livrer, l'équipe Sécurité débarque, scanne tout et bloque le déploiement à cause d'une faille critique. 
