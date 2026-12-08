@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Le trajet d’une API Express, de Jenkins à la réponse HTTP</title><desc id="desc">Quatre étapes numérotées, en deux colonnes reliées par des flèches : Jenkins, registre, OpenChoreo et test HTTP.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m0 0 8 4-8 4z" fill="#187c76"/></marker></defs>
+<rect width="1200" height="500" rx="24" fill="#eaf2f7"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="50" y="57" fill="#163044" font-size="29" font-weight="bold">Quatre étapes, trois preuves à conserver</text>
+<text x="50" y="92" fill="#425c70" font-size="19">Référence de l’image • version liée à l’environnement • réponse HTTP</text>
+<g fill="#fff" stroke="#aabfca" stroke-width="1.5">
+ <rect x="49" y="122" width="511" height="136" rx="20"/><rect x="640" y="122" width="511" height="136" rx="20"/>
+ <rect x="640" y="313" width="511" height="136" rx="20"/><rect x="49" y="313" width="511" height="136" rx="20"/>
+</g>
+<g fill="none" stroke="#187c76" stroke-width="3" marker-end="url(#a)">
+ <path d="M575 190h47"/><path d="M898 267v31"/><path d="M628 381h-53"/>
+</g>
+<g fill="#123a49">
+ <circle cx="91" cy="166" r="22"/><circle cx="682" cy="166" r="22"/><circle cx="682" cy="358" r="22"/><circle cx="91" cy="358" r="22"/>
+</g>
+<g fill="#d3fbed" font-size="17" font-weight="bold" text-anchor="middle">
+ <text x="91" y="172">01</text><text x="682" y="172">02</text><text x="682" y="364">03</text><text x="91" y="364">04</text>
+</g>
+<g fill="#102e40" font-size="24" font-weight="bold">
+ <text x="130" y="175">Jenkins</text><text x="721" y="175">Registre Docker</text><text x="721" y="367">OpenChoreo</text><text x="130" y="367">Vérification HTTP</text>
+</g>
+<g fill="#3b5568" font-size="18">
+ <text x="130" y="217">Teste le code et publie l’image.</text>
+ <text x="721" y="217">Conserve le tag Git et le digest.</text>
+ <text x="721" y="409">Associe la version à development.</text>
+ <text x="130" y="409">GET /api/health doit répondre 200.</text>
+</g>
+</g>
+</svg>
