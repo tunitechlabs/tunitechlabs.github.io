@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840" role="img" aria-labelledby="title desc">
+<title id="title">De Jenkins à OpenChoreo</title><desc id="desc">Couverture TuniTechLabs : pipeline CI, image Docker et plateforme Kubernetes.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#071520"/><stop offset="1" stop-color="#152740"/></linearGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#4a6479" stroke-width="1" opacity=".28"/></pattern>
+  <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="m0 0 6 3-6 3z" fill="#6ff3d0"/></marker>
+</defs>
+<rect width="1600" height="840" fill="url(#bg)"/>
+<path d="M852 0h748v840H852z" fill="url(#grid)"/>
+<path d="M0 0h1600v10H0z" fill="#66f5cf"/>
+<path d="M84 128h730" stroke="#527482" stroke-opacity=".7"/>
+<g font-family="DejaVu Sans, sans-serif">
+  <text x="85" y="95" fill="#76f9d5" font-size="24" font-weight="bold" letter-spacing="3">TUNITECHLABS / DEVOPS</text>
+  <text x="84" y="283" fill="#fff" font-size="79" font-weight="bold" letter-spacing="-2">De Jenkins</text>
+  <text x="84" y="386" fill="#fff" font-size="79" font-weight="bold" letter-spacing="-2">à OpenChoreo</text>
+  <text x="88" y="470" fill="#bacfe4" font-size="33">Déployer une API Express</text>
+  <text x="88" y="520" fill="#bacfe4" font-size="33">depuis une image Docker</text>
+  <rect x="86" y="627" width="416" height="57" rx="28" fill="#123b43" stroke="#507480"/>
+  <text x="111" y="664" fill="#aef5e1" font-size="22" font-weight="bold" letter-spacing="1">01 / DU COMMIT AU HTTP 200</text>
+  <text x="88" y="771" fill="#84a6bf" font-size="19" letter-spacing="2">SÉRIE : DU PIPELINE CI À LA PLATEFORME</text>
+</g>
+<g transform="translate(908 138)">
+ <rect x="0" y="0" width="576" height="563" rx="38" fill="#0b1c2b" stroke="#466478" stroke-width="2"/>
+ <g font-family="DejaVu Sans, sans-serif">
+  <text x="48" y="76" fill="#90b1c8" font-size="18" font-weight="bold" letter-spacing="3">FLUX DE LIVRAISON</text>
+  <g transform="translate(51 114)">
+   <rect width="464" height="93" rx="18" fill="#173747"/><circle cx="45" cy="46" r="24" fill="#6ff3d0"/>
+   <path d="m34 47 8 8 15-17" fill="none" stroke="#102837" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="90" y="45" fill="#fff" font-size="25" font-weight="bold">Jenkins</text><text x="90" y="72" fill="#b0cadc" font-size="17">Teste et construit</text>
+  </g>
+  <path d="M283 215v28" stroke="#6ff3d0" stroke-width="3" marker-end="url(#arr)"/>
+  <g transform="translate(51 257)">
+   <rect width="464" height="93" rx="18" fill="#1a334f"/><circle cx="45" cy="46" r="24" fill="#9bc8ff"/>
+   <path d="m45 33 13 7v14l-13 7-13-7V40zm0 14 13-7m-13 7-13-7m13 7v14" fill="none" stroke="#152a43" stroke-width="2.6"/>
+   <text x="90" y="45" fill="#fff" font-size="25" font-weight="bold">Registre Docker</text><text x="90" y="72" fill="#b0cadc" font-size="17">Conserve l’image et son digest</text>
+  </g>
+  <path d="M283 358v28" stroke="#6ff3d0" stroke-width="3" marker-end="url(#arr)"/>
+  <g transform="translate(51 400)">
+   <rect width="464" height="93" rx="18" fill="#20354e"/><circle cx="45" cy="46" r="24" fill="#b8c9ff"/>
+   <circle cx="45" cy="46" r="12" fill="none" stroke="#1a2b4d" stroke-width="2.5"/><path d="M45 31v30M30 46h30" stroke="#1a2b4d" stroke-width="2.5"/>
+   <text x="90" y="45" fill="#fff" font-size="25" font-weight="bold">OpenChoreo</text><text x="90" y="72" fill="#b0cadc" font-size="17">Déploie dans Kubernetes</text>
+  </g>
+ </g>
+</g>
+</svg>
