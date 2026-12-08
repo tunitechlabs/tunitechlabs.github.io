@@ -2,7 +2,7 @@
 layout: post
 title: "De Jenkins à OpenChoreo : déployer une API Express depuis une image Docker"
 description: "Construire une image dans Jenkins, la déployer avec OpenChoreo et vérifier le résultat côté Kubernetes et côté HTTP."
-date: 2026-12-14 09:00:00 +0100
+date: 2026-12-07 09:00:00 +0100
 categories: [DevOps, Platform Engineering]
 tags: [jenkins, docker, openchoreo, kubernetes, express]
 author: wahid_hamdi
