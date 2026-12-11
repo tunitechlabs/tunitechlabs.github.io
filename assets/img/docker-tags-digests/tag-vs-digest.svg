@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="476" viewBox="0 0 1200 476" role="img" aria-labelledby="t d">
+<title id="t">Le pointeur d’un tag et l’empreinte d’un digest</title><desc id="d">Simulation : aujourd’hui le tag et le digest pointent sur A. Demain le tag peut pointer sur B tandis que le digest reste sur A s’il est conservé.</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m0 0 8 4-8 4z" fill="#18635F"/></marker></defs>
+<rect width="1200" height="476" rx="22" fill="#EDF5F8"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="42" y="57" fill="#122D42" font-size="30" font-weight="bold">Même nom, même contenu ?</text>
+<text x="42" y="93" fill="#435E70" font-size="18">Exemple : le registre réassigne un tag entre deux livraisons.</text>
+<rect x="41" y="121" width="1118" height="275" rx="20" fill="white" stroke="#BBD1DB"/>
+<text x="71" y="174" fill="#15364A" font-size="20" font-weight="bold">Référence</text>
+<text x="447" y="174" fill="#15364A" font-size="20" font-weight="bold">Aujourd’hui</text>
+<text x="838" y="174" fill="#15364A" font-size="20" font-weight="bold">Demain</text>
+<path d="M69 192h1062M69 286h1062" stroke="#D9E6EB"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="18"><text x="71" y="248" fill="#0F3042">nginx:1.28-alpine</text><text x="71" y="341" fill="#0F3042">nginx@sha256:…</text></g>
+<g font-size="20" font-weight="bold">
+<rect x="438" y="217" width="214" height="48" rx="11" fill="#DDF6ED"/><text x="458" y="248" fill="#144A43">Manifeste A</text>
+<rect x="826" y="217" width="214" height="48" rx="11" fill="#FFE8C4"/><text x="846" y="248" fill="#674119">Manifeste B</text>
+<rect x="438" y="310" width="214" height="48" rx="11" fill="#DDF6ED"/><text x="458" y="341" fill="#144A43">Manifeste A</text>
+<rect x="826" y="310" width="214" height="48" rx="11" fill="#DDF6ED"/><text x="846" y="341" fill="#144A43">Manifeste A</text></g>
+<g stroke="#18635F" stroke-width="3" marker-end="url(#arr)"><path d="M680 241h112"/><path d="M680 333h112"/></g>
+<text x="43" y="444" fill="#36586E" font-size="17">Le digest reste utilisable seulement si le manifeste est encore disponible dans le registre.</text>
+</g></svg>
