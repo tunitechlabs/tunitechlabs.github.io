@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Du YAML à la passerelle">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07172a"/><stop offset="1" stop-color="#122b3d"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#194b62" opacity=".43"/></pattern></defs>
+<rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="76" y="77" width="290" height="43" rx="21" fill="#123848" stroke="#40dccb"/><text x="221" y="105" text-anchor="middle" fill="#84fbdf" font-family="DejaVu Sans" font-size="17" font-weight="bold">TUNITECHLABS  /  DEVOPS</text>
+<rect x="76" y="174" width="8" height="192" rx="4" fill="#44ead0"/>
+<g font-family="DejaVu Sans" font-weight="bold" fill="#f3fbff"><text x="109" y="254" font-size="69">Du YAML à la</text><text x="109" y="339" font-size="69">passerelle</text></g>
+<text x="110" y="409" font-family="DejaVu Sans" font-size="29" fill="#bccfdf">Lire un déploiement OpenChoreo</text>
+<g transform="translate(745 144)" font-family="DejaVu Sans" font-size="25" font-weight="bold">
+<rect width="337" height="89" rx="14" fill="#103447" stroke="#3ce5ce" stroke-width="2"/><text x="28" y="55" fill="#c3ffee">01</text><text x="89" y="55" fill="#fff">Manifestes</text>
+<path d="M166 89v26m-7-7 7 7 7-7" stroke="#f9c572" stroke-width="3" fill="none"/>
+<rect y="116" width="337" height="89" rx="14" fill="#103447" stroke="#3ce5ce" stroke-width="2"/><text x="28" y="171" fill="#c3ffee">02</text><text x="89" y="171" fill="#fff">Release</text>
+<path d="M166 205v26m-7-7 7 7 7-7" stroke="#f9c572" stroke-width="3" fill="none"/>
+<rect y="232" width="337" height="89" rx="14" fill="#103447" stroke="#3ce5ce" stroke-width="2"/><text x="28" y="287" fill="#c3ffee">03</text><text x="89" y="287" fill="#fff">Route HTTP</text>
+</g><path d="M76 519H1123" stroke="#31566a"/><text x="76" y="562" font-family="DejaVu Sans" font-size="20" fill="#b4cddd">Mini-TP  ·  API Express  ·  Kubernetes</text>
+</svg>
